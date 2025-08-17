@@ -22,15 +22,19 @@
   display: flex;
   flex-wrap: wrap;
   width: 800px;
+  height: 800px;
   border: solid black;
+  background-color: black;
   margin: auto;
+  gap: 1px;
 }
 
 .squares {
-  border: 1px solid black;
+  /* border: 1px solid black; */
+  background-color: white;
   height: 0; 
   flex-grow: 0;
-  flex-shrink: 0; 
+  flex-shrink: 1; 
 }
 
 #button-Container{

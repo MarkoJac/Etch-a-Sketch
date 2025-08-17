@@ -6,8 +6,8 @@ function addSquares(num) {
     for (let i = 0; i < num * num; i++) {
         const square = document.createElement("div");
         square.classList.toggle("squares");
-        square.style.flexBasis = `calc(100% / ${num})`;
-        square.style.paddingBottom = `calc(100% / ${num})`;
+        square.style.flexBasis = `calc(100% / ${num} - 1px)`;
+        square.style.paddingBottom = `calc(100% / ${num} - 1px)`;
         divContainer.appendChild(square);
     }
 }
