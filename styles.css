@@ -8,3 +8,17 @@
   padding: 0;
   font: inherit;
 }
+
+#grid-Container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 800px;
+  border: solid black;
+
+  /* background-color: black; */
+}
+
+.squares {
+  border: 1px solid black;
+  height: 0;  
+}
