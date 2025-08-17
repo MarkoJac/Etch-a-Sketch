@@ -9,16 +9,32 @@
   font: inherit;
 }
 
+.title{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  font-size: 25px;
+  font-weight: bold;
+}
+
 #grid-Container {
   display: flex;
   flex-wrap: wrap;
   width: 800px;
   border: solid black;
-
-  /* background-color: black; */
+  margin: auto;
 }
 
 .squares {
   border: 1px solid black;
   height: 0;  
+}
+
+#button-Container{
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  padding-top: 25px;
 }
