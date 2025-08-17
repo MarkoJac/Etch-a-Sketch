@@ -28,7 +28,9 @@
 
 .squares {
   border: 1px solid black;
-  height: 0;  
+  height: 0; 
+  flex-grow: 0;
+  flex-shrink: 0; 
 }
 
 #button-Container{
