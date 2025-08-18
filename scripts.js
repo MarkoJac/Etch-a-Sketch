@@ -1,5 +1,5 @@
 // Generate divs
-const divContainer = document.querySelector("#grid-Container");
+const divContainer = document.querySelector(".grid-Container");
 
 
 function addSquares(num) {
@@ -33,18 +33,22 @@ function getRandomColor(){
     return `rgb(${r},${g},${b})`;
 }
 
-let colorMode = "rainbow";
+let colorMode = "black";
 
 function colorChange(event) {
 
     switch (colorMode) {
         case "black":
-            event.target.style.backgroundColor = "black";
+            if (event.target.classList.contains("squares")){
+            event.target.style.backgroundColor = "rgba(0, 0, 0, 1)";
+            event.target.style.opacity = Math.min(+event.target.style.opacity + 0.1, 1);
+            }
             break;
 
         case "rainbow":
             if (event.target.classList.contains("squares")) {
             event.target.style.backgroundColor = getRandomColor();
+            event.target.style.opacity = Math.min(+event.target.style.opacity + 0.1, 1);
             }
             break;
 
@@ -53,4 +57,28 @@ function colorChange(event) {
     }
 }
 
-divContainer.addEventListener("mouseover", colorChange);
+divContainer.addEventListener("mouseover", (colorChange));
+
+// Nice UX Features like changing between black and color
+
+const blackButton = document.querySelector("#black");
+blackButton.addEventListener("click", function(){
+    colorMode = "black";
+});
+
+const rainbowButton = document.querySelector("#rainbow");
+rainbowButton.addEventListener("click", function(){
+    colorMode = "rainbow";
+});
+
+const clearButton = document.querySelector("#clear");
+clearButton.addEventListener("click", function(){
+    const revertChanges = divContainer.querySelectorAll("div");
+    revertChanges.forEach(square => {
+        square.style.backgroundColor = "white";
+        square.style.opacity = 0.1;
+
+    })
+});
+
+
