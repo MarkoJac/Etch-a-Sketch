@@ -18,7 +18,7 @@ const sizeButton = document.querySelector("#grid-size");
 sizeButton.addEventListener("click", function(){
     let input = prompt("Enter a number 1-100");
     let num = +input;
-    if (input === "null" || input === "undefined" || input ==="0" || num > 100) {
+    if (input === null || input === undefined || input ==="0" || num > 100) {
         return;
     } 
     divContainer.replaceChildren();
